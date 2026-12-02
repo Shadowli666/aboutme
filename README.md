@@ -1,94 +1,72 @@
 # **LUIS F. MORENO O.**
-**Desarrollador Full-Stack**
-Ciudad Ojeda, Zulia, Venezuela | (+58) 424-621-2536 | luisfm2000@hotmail.com
+**Mid-Level Backend Developer**
+Ciudad Ojeda, Zulia, Venezuela | (+58) 424-621-2536 | luisfmo2000@gmail.com
 [linkedin.com/in/luis-felipe-mo](http://linkedin.com/in/luis-felipe-mo) | [github.com/Shadowli666](http://github.com/Shadowli666)
 
 ---
 
-### **Perfil Profesional**
+### **Perfil Profesional / Professional Profile**
 
-Desarrollador Full-Stack con más de 3 años de experiencia construyendo aplicaciones web robustas y escalables, especializado en el stack **TALL (Tailwind CSS, Alpine.js, Laravel, Livewire)**. Experiencia comprobada en diseño e implementación de sistemas de gestión, migración de infraestructura y optimización de procesos críticos mediante software. Orientado a entregar soluciones limpias, mantenibles y con impacto real en los usuarios.
+**[ES]** Desarrollador Backend con más de 4 años de experiencia transformando sistemas legacy en aplicaciones robustas y escalables. Especialista en el ecosistema **Laravel (v13)** y el stack TALL. Experto en la migración de arquitecturas "Pure PHP" hacia patrones de diseño modernos, optimización de bases de datos relacionales y automatización de procesos financieros y logísticos.
 
----
-
-### **Proyectos Destacados**
-
-**Sistema de Gestión Médica Integral**
-`Laravel` · `Livewire` · `Alpine.js` · `Tailwind CSS` · `Docker` · `MySQL`
-
-Sistema web para la gestión centralizada de información médica, actualmente en producción y con más de **46.000 pacientes registrados**. Incluye módulos de inventario, estadísticas y trazabilidad de datos. Contenerizado con Docker para garantizar portabilidad y consistencia entre entornos. Migrado exitosamente a servidor local, mejorando la seguridad y el control sobre los datos sensibles.
+**[EN]** Backend Developer with over 4 years of experience transforming legacy systems into robust and scalable applications. Specialist in the **Laravel (v13)** ecosystem and the TALL stack. Expert in migrating "Pure PHP" architectures toward modern design patterns, relational database optimization, and automation of financial and logistical processes.
 
 ---
 
-**Sistema de Gestión de Pasantías** *(Uniojeda)*
-`Excel` · `Visual Basic for Applications (VBA)`
+### **Experiencia Profesional / Professional Experience**
 
-Corrección de errores críticos en un sistema de gestión de pasantías desarrollado en Excel/VBA. Se implementaron firmas y sellos digitales, y se actualizaron y estandarizaron los documentos de entrega institucional, reduciendo inconsistencias en el proceso administrativo.
+**Backend Developer**
+*Fundación Divino Niño* | 2024 - Actualidad
 
----
+**[ES]**
+- **Migración de Sistema Legacy:** Lideré la transición integral de una plataforma en PHP puro (sin arquitectura) a una solución robusta basada en **Laravel 13 y PHP 8.4**, mejorando la mantenibilidad y seguridad del sistema.
+- **Ventas Multimoneda y Finanzas:** Diseñé e implementé el núcleo de **Ventas Multimoneda (USD/BS)** con automatización de **Cierre y Arqueo de Caja**, optimizando la conciliación financiera y eliminando errores en el procesamiento de múltiples métodos de pago.
+- **Gestión de Datos a Escala:** Administro y optimizo la base de datos de **50.500 pacientes**, garantizando la integridad de los datos y la eficiencia en consultas complejas.
+- **Módulos de Logística y Salud:**
+  - **Inventario, Gestión y Mantenimiento de Activos:** Implementé el control centralizado de activos de la fundación, incluyendo trazabilidad de mantenimiento preventivo/correctivo.
+  - **Gestión de Banco de Medicamentos:** Diseñé el sistema de control de stock de insumos médicos con automatización de entradas/salidas.
+  - **Control de Biopsias:** Sistema de seguimiento de muestras que garantiza la trazabilidad desde la recepción hasta el resultado.
+- **Arquitectura de API:** Desarrollé la API V1 para la integración con servicios de terceros, facilitando la escalabilidad del ecosistema digital.
 
-### **Experiencia Profesional**
-
-**Programador Backend (Remoto)**
-*Fundación Divino Niño*
-2024 - Actualidad
-
-- Desarrollador principal del sistema de gestión médica integral (ver Proyectos), actualmente con más de **46.000 pacientes** en producción.
-- Responsable del análisis y diseño del **modelo de datos**, garantizando la integridad y escalabilidad de la base de datos.
-- Diseñé e implementé los módulos de **Inventario y Estadística**, optimizando la trazabilidad de información clínica.
-- Ejecuté la migración completa de la plataforma a servidor local, reforzando la seguridad y soberanía de los datos.
-- Gestiono el entorno de desarrollo con **Docker**, asegurando consistencia entre ambientes.
+**[EN]**
+- **Legacy System Migration:** Led the comprehensive transition from a pure PHP platform (no architecture) to a robust solution based on **Laravel 13 and PHP 8.4**, enhancing system maintainability and security.
+- **Multi-currency Sales & Finance:** Designed and implemented the core **Multi-currency Sales module (USD/BS)** with automated **Cash Closure and Cash Count**, optimizing financial reconciliation and eliminating errors in multi-payment method processing.
+- **Data Management at Scale:** Managing and optimizing a database of **50,500 patients**, ensuring data integrity and efficiency in complex queries.
+- **Logistics & Health Modules:**
+  - **Medicine Bank & Inventory:** Automated entry/exit control and stock traceability.
+  - **Biopsy Tracking:** Sample tracking system ensuring traceability from reception to final result.
+- **API Architecture:** Developed API V1 for integration with third-party services, facilitating the digital ecosystem's scalability.
 
 ---
 
 **Docente de Ingeniería de Sistemas**
-*Instituto Universitario Politécnico Santiago Mariño (IUPSM)*
-2025 - Actualidad
+*Instituto Universitario Politécnico Santiago Mariño (IUPSM)* | 2025 - Actualidad
 
-- Imparto **Introducción a la Computación, Programación No Numérica, Estructuras de Datos, Programación en Python y Programación de Bases de Datos**.
-- Diseño planes de estudio con enfoque práctico orientado a resolución de problemas y pensamiento algorítmico.
-
----
-
-**Docente & Asistente Administrativo**
-*Uniojeda*
-2022 - 2025
-
-- Impartí cursos de **Algoritmos, Desarrollo Web, Ingeniería de Software y Bases de Datos** a más de 300 estudiantes.
-- Corregí y mejoré el sistema interno de gestión de pasantías (Excel/VBA): implementación de firmas, sellos y estandarización de documentos de entrega.
-- Coordiné las operaciones del decanato de ingeniería y generé reportes de datos para decisiones estratégicas, logrando una **reducción del 60% en tiempos administrativos**.
+**[ES]** Imparto cátedras de **Estructuras de Datos, Programación No Numérica, Python y Bases de Datos**.
+**[EN]** Teaching courses in **Data Structures, Non-Numerical Programming, Python, and Database Programming**.
 
 ---
 
-### **Competencias Técnicas**
+**Coordinador de Pasantías & Docente**
+*Uniojeda* | 2022 - 2025
+
+**[ES]** Como **Coordinador de Pasantías**, optimicé el sistema institucional mediante VBA/Excel, logrando una **reducción del 60%** en tiempos administrativos y mejorando el seguimiento académico de los estudiantes.
+**[EN]** As **Internship Coordinator**, I optimized the institutional management system using VBA/Excel, achieving a **60% reduction** in administrative times and improving academic tracking for students.
+
+---
+
+### **Competencias Técnicas / Technical Skills**
 
 | Área | Tecnologías |
 |---|---|
-| **Backend** | PHP, Laravel, Livewire, SQL, Python |
-| **Frontend** | JavaScript, Alpine.js, HTML5, CSS3, Tailwind CSS |
-| **DevOps / Herramientas** | Docker, Git |
-| **Otros** | VBA, Excel Avanzado, Google Suite, Photoshop |
+| **Backend** | PHP 8.4, Laravel 13, MySQL, REST APIs, Python |
+| **Frontend** | Livewire 4, Alpine.js, Tailwind CSS 4 |
+| **DevOps** | Docker, Git, CI/CD Basal |
+| **Herramientas** | VBA, Excel Avanzado |
 
 ---
 
-### **Educación**
+### **Educación / Education**
 
-**Ingeniero de Computación**
-*Universidad Alonso de Ojeda*, Zulia, Venezuela — 2017 - 2021
-
----
-
-### **Certificaciones Relevantes**
-
-- Programación Orientada a Objetos con Python — *Next U* (2024)
-- Estructuras de Datos con Python — *Next U* (2024)
-- Programación Web (JavaScript, CSS3, HTML5) — *Udemy* (2020)
-- Impacto de la IA en la Empresa — *Structuralia* (2023)
-- Soporte Técnico y Troubleshooting — *Next U* (2024)
-
----
-
-### **Idiomas**
-
-- **Español:** Nativo
-- **Inglés:** Intermedio (B1/B2)
+**Ingeniero de Computación / Computer Engineer**
+*Universidad Alonso de Ojeda*, Venezuela — 2017 - 2022

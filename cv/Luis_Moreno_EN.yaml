@@ -1,0 +1,79 @@
+cv:
+  name: Luis Felipe Moreno Oropeza
+  headline: Backend Developer | Computer Engineer
+  location: Ciudad Ojeda, Zulia, Venezuela
+  email: luisfmo2000@gmail.com
+  phone: "+584246212536"
+  social_networks:
+    - network: LinkedIn
+      username: luis-felipe-mo
+    - network: GitHub
+      username: Shadowli666
+  sections:
+    professional_summary:
+      - Backend Developer with over 4 years of experience specializing in the **Laravel (v13)** ecosystem. Proven track record of leading complex digital transformations, migrating non-architected **Pure PHP legacy systems** into robust, modern applications. Expert in designing critical business logic for financial, logistical, and medical data management systems.
+    experience:
+      - company: Fundación Divino Niño
+        position: Backend Developer
+        start_date: 2024-01
+        end_date: present
+        location: Remote
+        highlights:
+          - "**Legacy System Migration:** Led the complete refactor of a pure PHP platform into a robust solution based on **Laravel 13 & PHP 8.4**."
+          - "**Multi-currency Sales & Finance:** Designed and implemented the core **Multi-currency Sales module (USD/BS)** with automated **Cash Closure and Cash Count**, eliminating financial reconciliation errors."
+          - "**Data Management at Scale:** Optimized and managed a relational database with over **50,500 patient records**, ensuring data integrity and high performance."
+          - "**Inventory, Asset Management & Maintenance:** Implemented a centralized tracking system for physical assets, including preventive and corrective maintenance workflows."
+          - "**Medicine Bank Management:** Designed a comprehensive stock control module for medical supplies, automating entry/exit logging and inventory levels."
+          - "**Biopsy Tracking:** Implemented a sample tracking workflow ensuring traceability from reception to clinical results delivery."
+          - "**API Architecture:** Designed and implemented **RESTful API V1** for third-party integrations and digital ecosystem scalability."
+      - company: Instituto Universitario Politécnico Santiago Mariño (IUPSM)
+        position: Systems Engineering Lecturer
+        start_date: 2025-01
+        end_date: present
+        location: Zulia, Venezuela
+        highlights:
+          - "Lecturing on **Data Structures, Python Programming, and Database Systems**."
+          - "Focusing on algorithmic problem-solving and software engineering design patterns."
+      - company: Uniojeda
+        position: Internship Coordinator & Lecturer
+        start_date: 2022-01
+        end_date: 2025-01
+        location: Zulia, Venezuela
+        highlights:
+          - "As **Internship Coordinator**, optimized the institutional management system using **VBA and Excel**, achieving a **60% reduction** in processing times."
+          - "Technical training for over 300 students in Web Development and Software Engineering courses."
+    skills:
+      - label: Backend
+        details: PHP 8.4, Laravel 13, MySQL, RESTful APIs, Python, Database Design
+      - label: Frontend
+        details: Livewire 4, Alpine.js, JavaScript, Tailwind CSS 4, HTML5/CSS3
+      - label: Tools & DevOps
+        details: Docker, Git, CI/CD, VBA, Excel Advanced, Linux
+    education:
+      - institution: Universidad Alonso de Ojeda (UNIOJEDA)
+        area: ""
+        degree: Computer Engineer
+        start_date: 2017
+        end_date: 2022
+        location: Ciudad Ojeda, Zulia
+        highlights:
+          - "(Studies: 2017 – 2021 · Graduated: July 2022)"
+          - "Registered under No. 1043 of the respective book"
+    certifications:
+      - bullet: "OOP & Data Structures with Python — *Next U* (2024)"
+      - bullet: "Full-Stack Web Development — *Udemy* (2020)"
+      - bullet: "AI Impact in Business — *Structuralia* (2023)"
+      - bullet: "Technical Support — *Next U* (2024)"
+    languages:
+      - label: Spanish
+        details: Native
+      - label: English
+        details: Intermediate (B1/B2)
+
+design:
+  theme: harvard
+  page:
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in

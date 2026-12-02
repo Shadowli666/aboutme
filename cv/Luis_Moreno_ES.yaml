@@ -1,0 +1,81 @@
+cv:
+  name: Luis Felipe Moreno Oropeza
+  headline: Desarrollador Backend | Ingeniero de Computación
+  location: Ciudad Ojeda, Zulia, Venezuela
+  email: luisfmo2000@gmail.com
+  phone: "+584246212536"
+  social_networks:
+    - network: LinkedIn
+      username: luis-felipe-mo
+    - network: GitHub
+      username: Shadowli666
+  sections:
+    resumen_profesional:
+      - Desarrollador Backend con más de 4 años de experiencia transformando sistemas legacy en aplicaciones robustas y escalables. Especialista en el ecosistema **Laravel (v13)** y el stack TALL. Experto en la migración de arquitecturas de "PHP puro" hacia patrones de diseño modernos, optimización de bases de datos y automatización de procesos financieros y logísticos.
+    experiencia:
+      - company: Fundación Divino Niño
+        position: Desarrollador Backend
+        start_date: 2024-01
+        end_date: present
+        location: Remoto
+        highlights:
+          - "**Migración de Sistema Legacy:** Lideré el refactor completo de una plataforma en PHP puro hacia una solución robusta basada en **Laravel 13 y PHP 8.4**."
+          - "**Ventas Multimoneda y Finanzas:** Diseñé e implementé el núcleo de **Ventas Multimoneda (USD/BS)** con automatización de **Cierre y Arqueo de Caja**, eliminando errores en conciliaciones financieras."
+          - "**Gestión de Datos a Escala:** Optimicé y administro una base de datos relacional con más de **50.500 registros de pacientes**, garantizando integridad y alto rendimiento."
+          - "**Inventario, Gestión y Mantenimiento de Activos:** Implementé el sistema de control centralizado de activos físicos, incluyendo la trazabilidad de mantenimiento preventivo y correctivo."
+          - "**Gestión de Banco de Medicamentos:** Diseñé un módulo integral para el control de stock de insumos médicos, automatizando el registro de entradas y salidas."
+          - "**Control de Biopsias:** Implementé un flujo de seguimiento de muestras asegurando la trazabilidad desde la recepción hasta la entrega de resultados."
+          - "**Arquitectura de API:** Diseñé e implementé la **API RESTful V1** para integraciones con terceros y escalabilidad del ecosistema digital."
+      - company: Instituto Universitario Politécnico Santiago Mariño (IUPSM)
+        position: Docente de Ingeniería de Sistemas
+        start_date: 2025-01
+        end_date: present
+        location: Zulia, Venezuela
+        highlights:
+          - "Impartición de cátedras en **Estructuras de Datos, Programación en Python y Sistemas de Bases de Datos**."
+          - "Enfoque en la resolución de problemas algorítmicos y patrones de diseño de ingeniería de software."
+      - company: Universidad Alonso de Ojeda (Uniojeda)
+        position: Coordinador de Pasantías & Docente
+        start_date: 2022-01
+        end_date: 2025-01
+        location: Zulia, Venezuela
+        highlights:
+          - "Como **Coordinador de Pasantías**, optimicé el sistema institucional mediante **VBA y Excel**, logrando una **reducción del 60%** en tiempos de procesamiento."
+          - "Formación técnica de más de 300 estudiantes en cursos de Desarrollo Web e Ingeniería de Software."
+    competencias:
+      - label: Backend
+        details: PHP 8.4, Laravel 13, MySQL, APIs RESTful, Python, Diseño de BD
+      - label: Frontend
+        details: Livewire 4, Alpine.js, JavaScript, Tailwind CSS 4, HTML5/CSS3
+      - label: Herramientas y DevOps
+        details: Docker, Git, CI/CD, VBA, Excel Avanzado, Linux
+    educacion:
+      - institution: Universidad Alonso de Ojeda (UNIOJEDA)
+        area: ""
+        degree: Ingeniero de Computación
+        start_date: 2017
+        end_date: 2022
+        location: Ciudad Ojeda, Zulia
+        highlights:
+          - "(Estudios: 2017 – 2021 · Graduado: Julio 2022)"
+          - "Título registrado bajo el Nº 1043 del libro respectivo"
+    certificaciones:
+      - bullet: "POO y Estructuras de Datos con Python — *Next U* (2024)"
+      - bullet: "Programación Web (Full-Stack) — *Udemy* (2020)"
+      - bullet: "Impacto de la IA en la Empresa — *Structuralia* (2023)"
+      - bullet: "Soporte Técnico — *Next U* (2024)"
+    idiomas:
+      - label: Español
+        details: Nativo
+      - label: Inglés
+        details: Intermedio (B1/B2)
+
+design:
+  theme: harvard
+  page:
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in
+locale:
+  language: spanish
